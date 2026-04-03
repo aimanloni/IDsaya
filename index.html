@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script>
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(userAgent)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.posdigicert.idsaya&pcampaignid=web_share";
+    } else if (/iPad|iPhone|iPod/.test(userAgent)) {
+      window.location.href = "https://apps.apple.com/us/app/idsaya/id6458880563";
+    } else {
+      window.location.href = "https://play.google.com/store";
+    }
+  </script>
+</head>
+<body>
+  <p>Sila tunggu, anda sedang diarahkan ke aplikasi…</p>
+</body>
+</html>
